@@ -1,0 +1,64 @@
+Simple Browser 0.5 für Ubuntu
+
+Im App-Menü „Simple Browser“ wählen. Rechtsklick auf einen Tab oder das Plus
+öffnet die Tab-Befehle und das Untermenü „Simple Browser“. Ein Lautsprecher
+im Tab schaltet dessen Ton per Klick um.
+
+Strg+O                Dateien öffnen (auch mehrere)
+Strg+L                Adresse, Dateipfad oder Google-Suchbegriff
+Strg+T / Strg+W       Tab öffnen / schließen
+Strg+Umschalt+T       Geschlossenen Tab wieder öffnen
+Strg+Tab              Nächster Tab (rückwärts mit Umschalt)
+Strg+1 bis 8 / 9      Bestimmter Tab / letzter Tab
+Strg+Umschalt+A       Tabs durchsuchen
+Strg+F                Auf Seite suchen
+Strg+D                Lesezeichen speichern, ändern oder löschen
+Strg+Umschalt+O       Lesezeichen öffnen
+Strg+H                Verlauf dieses Fensters
+Strg+J                Downloads
+Strg+N                Neues Fenster
+Strg+Umschalt+N       Privates Fenster (hellviolette Tableiste)
+Strg+P                Drucken oder als PDF ausgeben
+Strg+M                Ton des Tabs aus- oder einschalten
+Strg+,                Zeit bis zum Entladen ändern
+Strg+Umschalt+Entf    Browserdaten löschen (nach Bestätigung)
+Alt+Links / Rechts    Zurück / vorwärts
+Strg+R, F5            Neu laden (mit Umschalt ohne Cache)
+Strg+Plus/Minus/0     Vergrößern / verkleinern / Originalgröße
+F11                   Vollbild umschalten
+Mittelklick           Link im Hintergrund öffnen oder Tab schließen
+
+Hintergrundlinks laden beim ersten Anklicken. Nach standardmäßig einer
+Minute im Hintergrund werden geeignete Webseiten entladen. Für YouTube,
+TikTok, Twitch und Vimeo beträgt die Frist höchstens 20 Sekunden. Ein
+Mond kennzeichnet einen entladenen Tab. Bei Auswahl wird er neu geladen.
+Verlauf und Zoom bleiben normalerweise erhalten. Dynamische Seiten können
+dabei ihren Zustand verlieren. Erkannte Eingaben, Wiedergabe und POST-Seiten
+sind geschützt. Die Erkennung ist bei eingebetteten Inhalten begrenzt.
+
+Unterstützt werden u. a. PDF, Webseiten, Text, Markdown und Quelltext
+(als Text bis 16 MiB), Bilder und gängige Audio- und Videodateien.
+Die Wiedergabe hängt von den installierten GStreamer-Codecs ab.
+BROWSER_GPU=1 aktiviert Grafikbeschleunigung für alle Seiten, 0 schaltet
+sie ab. Ohne Vorgabe wird sie bei bekannten Videoseiten aktiviert.
+
+Google liefert die Websuche, Browser formatiert die Treffer. Cookies,
+Websitedaten, Lesezeichen und Einstellungen liegen im normalen Profil
+unter ~/.local/share/de.lokal.Browser, der Cache unter ~/.cache/de.lokal.Browser.
+Das private Fenster nutzt ein temporäres Webprofil. Downloads, bewusst
+gespeicherte Lesezeichen und Einstellungen bleiben erhalten. Verlauf
+und Tabs werden beim Beenden nicht wiederhergestellt.
+
+Ab Version 0.4 wird WebKit beim ersten Tippen vorbereitet. Die Eingabe
+wird erst beim Bestätigen als Suche oder Adresse aufgerufen. Browser
+nutzt den moderaten WebKit-Cache für wiederverwendbare Ressourcen.
+Der Cache kompletter Seiten bleibt deaktiviert. Strg+Umschalt+R lädt
+ohne Cache. Unter „Browserdaten löschen“ können auch Cookies und
+Websitedaten gelöscht werden.
+
+Version 0.5
+F1 zeigt Tastenkürzel und Suchbefehle. Mit !w, !gh, !yt, !img und !maps
+vor dem Suchbegriff direkt bei Wikipedia, GitHub, YouTube oder Google
+suchen. Im Tabmenü „Werkzeuge“ lassen sich Tabs umbenennen, doppelte
+Adressen schließen, alle Webadressen kopieren und andere Tabs stummschalten.
+„Tab wach halten“ verhindert das Entladen dieses Tabs.

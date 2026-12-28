@@ -1,0 +1,13 @@
+Package: simple-browser
+Version: 0.5.0-1
+Architecture: all
+Maintainer: Simple Browser <311888186+Luca189672@users.noreply.github.com>
+Section: web
+Replaces: browser-webkit-local
+Conflicts: browser-webkit-local
+Recommends: gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-plugins-bad
+Priority: optional
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1 (>= 2.40), librsvg2-common
+Description: Simple Browser mit minimalistischer Oberfläche für Ubuntu
+ GTK-Browser auf Basis von WebKitGTK mit automatischem Entladen
+ inaktiver Tabs und Google-Websuche.

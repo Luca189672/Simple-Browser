@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Simple Browser
+GenericName=Webbrowser
+Comment=Im Web surfen, Dateien öffnen und mit Google suchen
+Exec=simple-browser %U
+Icon=de.lokal.Browser
+Terminal=false
+StartupNotify=true
+Categories=Network;WebBrowser;
+Keywords=Internet;Web;Google;PDF;
+MimeType=x-scheme-handler/http;x-scheme-handler/https;text/html;application/xhtml+xml;application/pdf;text/plain;text/markdown;text/css;text/csv;text/javascript;application/json;application/xml;text/xml;application/yaml;image/png;image/jpeg;image/svg+xml;image/bmp;image/gif;image/webp;image/avif;image/vnd.microsoft.icon;audio/mpeg;audio/ogg;audio/mp4;audio/flac;audio/x-wav;audio/x-opus+ogg;video/mp4;video/webm;video/ogg;
